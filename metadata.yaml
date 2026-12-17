@@ -7,7 +7,7 @@ desc: >-
   并提供 /动态 指令与自动注入。
 version: 1.0.0
 author: Sulingyan
-repo: https://github.com/<your-name>/astrbot-qzone-viewer
+repo: https://github.com/Wuyan3023/astrbot-qzone-viewer
 astrbot_version: ">=4.17.0"
 tags:
   - QQ空间
