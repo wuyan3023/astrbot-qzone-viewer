@@ -1,0 +1,8 @@
+{
+  "ffmpeg_path": {
+    "type": "string",
+    "description": "ffmpeg 可执行文件路径（留空则从系统 PATH 查找 ffmpeg）",
+    "default": "",
+    "hint": "例如 C:\\\\ffmpeg\\\\bin\\\\ffmpeg.exe；不填也可以，只要命令行里能运行 ffmpeg"
+  }
+}

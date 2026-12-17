@@ -1,0 +1,15 @@
+name: qzone_viewer
+display_name: QQ空间动态查看
+short_desc: 让 LLM 读取并理解 QQ 空间动态（含图片与视频抽帧）
+desc: >-
+  把 QQ 空间动态接入对话：支持查看自己或指定 QQ 号的公开说说，
+  对图片用视觉模型描述，对视频抽帧后再让视觉模型理解，
+  并提供 /动态 指令与自动注入。
+version: 1.0.0
+author: Sulingyan
+repo: https://github.com/<your-name>/astrbot-qzone-viewer
+astrbot_version: ">=4.17.0"
+tags:
+  - QQ空间
+  - 动态
+  - 视频理解
