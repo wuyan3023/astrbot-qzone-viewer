@@ -1417,7 +1417,11 @@ class QzoneViewer(Star):
     @filter.on_llm_request()
     async def auto_inject_qzone(self, event: AstrMessageEvent, req: ProviderRequest):
         text = event.message_str or ""
-        if not any(k in text for k in KEYWORDS):
+        # 关键词，或口语化的"我（之前/刚…）发的"
+        if not any(k in text for k in KEYWORDS) and not re.search(
+            r"我(?:之前|刚才|刚刚|刚|昨天|前天|上次|上周|早些时候)?发(?:的|了)",
+            text,
+        ):
             return
         # 只在"真的要看"时才拉数据（光提一句"空间"不值得等 20 秒）
         if not re.search(r"(看|瞧|翻|查|评|读)", text):
